@@ -13,5 +13,6 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-, "app/(tabs)/explore.js", "app/(tabs)/_layout.js", "app/_layout.js", "app/modal.js"  ]
+  ],
+  "exclude": ["node_modules", "supabase/functions", "dist"]
 }
